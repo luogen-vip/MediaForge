@@ -3,7 +3,7 @@
 > 作者：**罗根** · 开源仓库：<https://github.com/luogen-vip/MediaForge>
 
 一款基于 **FFmpeg转码** 的安卓媒体工具箱。所有转换都是像素级/采样级重编码，
-经过 FFprobe 容器校验——
+经过 FFprobe 容器校验
 
 ## 功能
 
