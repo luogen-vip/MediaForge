@@ -32,8 +32,12 @@ jobs:
       # 否则量化产物手机端可能不兼容。
       - name: Prepare LaMa inpainting model (skip if bundled)
         run: |
-          pip install --quiet "onnxruntime==1.19.2" onnx numpy
-          python scripts/prepare_model.py
+          if [ -f app/src/main/assets/inpaint_model.onnx ]; then
+            echo "Bundled inpaint model detected; skip model preparation."
+          else
+            pip install --quiet "onnxruntime==1.19.2" onnx numpy
+            python scripts/prepare_model.py
+          fi
 
       - name: Build APK
         run: gradle assembleRelease --no-daemon --stacktrace
