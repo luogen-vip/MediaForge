@@ -30,21 +30,18 @@
 - Package name: `com.logan.mediaforge`
 - Release keyword: `MediaForge`
 
-## 5. Screenshots（截图待补充）
+## 5. Screenshots（截图）
 
-当前目录 JSON 中截图列表为空。Orion 表单允许勾选“无截图确认”后提交，但正式上架前建议补 3 张真机截图。安装 v1.4.6 后，建议在手机上截取并上传到仓库 `assets/screenshots/`，再把公开直链填入：
+已从你提供的真机截图中选用 3 张，依次填入截图区：
 
-1. 转换页（视频/音频参数与输出格式）
-2. 任务页（任务进度、结果预览或播放条）
-3. 图片/去水印/识别页（任选一个最能展示核心能力的页面）
+1. 视频转换参数页：
+   `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/1-convert.webp`
+2. 转换任务中心：
+   `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/2-tasks.webp`
+3. 图片去水印页：
+   `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/3-watermark.webp`
 
-截图直链格式：
-
-- `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/1-convert.png`
-- `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/2-tasks.png`
-- `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/3-tool.png`
-
-如果暂时不补截图，在截图区勾选“无截图确认 / no screenshots”选项后再提交。
+提交前确认三张截图缩略图都能正常显示；不需要再勾选“无截图确认”。
 
 ## 提交动作
 

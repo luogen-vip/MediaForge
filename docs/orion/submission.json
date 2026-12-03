@@ -14,7 +14,11 @@
     "category": "Media",
     "author": "luogen-vip",
     "downloadUrl": "",
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/1-convert.webp",
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/2-tasks.webp",
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/3-watermark.webp"
+    ],
     "platform": "Android"
   }
 ]

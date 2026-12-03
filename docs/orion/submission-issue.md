@@ -3,7 +3,7 @@
 **状态：** 待通过 Orion Store App 内表单提交。
 
 - App 内填写表：`docs/orion/app-fill.md`
-- 截图：当前为空；提交时可勾选“无截图确认”，后续建议补 3 张真机截图。
+- 截图：已选用 3 张真机截图，直链见 `docs/orion/submission.json`。
 - 正式 Issue 链接：提交后回填到 `docs/orion/submission-issue-url.txt`
 
 ### App Submission Request（目标 JSON）
@@ -27,7 +27,11 @@ I would like to submit the following apps to Orion Store.
     "category": "Media",
     "author": "luogen-vip",
     "downloadUrl": "",
-    "screenshots": [],
+    "screenshots": [
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/1-convert.webp",
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/2-tasks.webp",
+      "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/3-watermark.webp"
+    ],
     "platform": "Android"
   }
 ]
