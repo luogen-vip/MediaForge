@@ -15,7 +15,7 @@ I would like to submit the following apps to Orion Store.
   {
     "name": "媒体格式工坊",
     "id": "media-forge",
-    "description": "Offline Android media toolkit for video-to-audio conversion, audio transcoding, video conversion, image format conversion, resizing, cropping, watermark removal and real format detection. Built with Kotlin, Jetpack Compose and FFmpegKit.",
+    "description": "Offline Android media toolkit for video/audio transcoding, image format conversion, resizing, cropping, watermark removal and real file format detection.",
     "icon": "https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/icons/icon-512.png",
     "repoUrl": "https://github.com/luogen-vip/MediaForge",
     "githubRepo": "luogen-vip/MediaForge",

@@ -26,7 +26,7 @@
 
 | App 页面中文 | 对应英文 | 填写内容 |
 |---|---|---|
-| 简介 | Description | 粘贴下面这段英文：<br>`Offline Android media toolkit for video-to-audio conversion, audio transcoding, video conversion, image format conversion, resizing, cropping, watermark removal and real format detection. Built with Kotlin, Jetpack Compose and FFmpegKit.` |
+| 简介 | Description | 粘贴下面这段英文：<br>`Offline Android media toolkit for video/audio transcoding, image format conversion, resizing, cropping, watermark removal and real file format detection.` |
 | 图标链接 | Icon URL | `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/icons/icon-512.png` |
 
 ## 4. 发布（Release）
