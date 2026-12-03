@@ -3,6 +3,7 @@
 **状态：** 待通过 Orion Store App 内表单提交。
 
 - App 内填写表：`docs/orion/app-fill.md`
+- 截图：当前为空；提交时可勾选“无截图确认”，后续建议补 3 张真机截图。
 - 正式 Issue 链接：提交后回填到 `docs/orion/submission-issue-url.txt`
 
 ### App Submission Request（目标 JSON）

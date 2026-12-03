@@ -32,7 +32,7 @@
 
 ## 5. Screenshots（截图待补充）
 
-当前目录 JSON 中截图列表为空。安装 v1.4.6 后，建议在手机上截取并上传到仓库 `assets/screenshots/`，再把公开直链填入：
+当前目录 JSON 中截图列表为空。Orion 表单允许勾选“无截图确认”后提交，但正式上架前建议补 3 张真机截图。安装 v1.4.6 后，建议在手机上截取并上传到仓库 `assets/screenshots/`，再把公开直链填入：
 
 1. 转换页（视频/音频参数与输出格式）
 2. 任务页（任务进度、结果预览或播放条）
@@ -43,6 +43,8 @@
 - `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/1-convert.png`
 - `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/2-tasks.png`
 - `https://raw.githubusercontent.com/luogen-vip/MediaForge/main/assets/screenshots/3-tool.png`
+
+如果暂时不补截图，在截图区勾选“无截图确认 / no screenshots”选项后再提交。
 
 ## 提交动作
 
