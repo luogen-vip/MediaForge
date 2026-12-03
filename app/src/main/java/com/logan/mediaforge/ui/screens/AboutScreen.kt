@@ -84,7 +84,7 @@ fun AboutScreen() {
     ) {
         Text("关于", style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold)
 
-        SectionCard("媒体工坊 MediaForge") {
+        SectionCard("媒体格式工坊 MediaForge") {
             Text("版本 v${BuildConfig.VERSION_NAME}", style = MaterialTheme.typography.bodyMedium)
             Text("作者：罗根", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.secondary)
@@ -142,9 +142,10 @@ fun AboutScreen() {
                 "• 视频 → 音频：真实 FFmpeg 转码，支持 WAV/MP3/M4A/AAC/FLAC/OGG/OPUS/WMA/AIFF/AMR/AC3/MP2/ALAC\n" +
                 "• 音频 → 音频：含同格式改参数（比特率/采样率/声道/位深）\n" +
                 "• 视频 → 视频：MP4/MOV/MKV/WEBM/AVI/TS，H.264/H.265/VP9\n" +
+                "• 图片：格式转换、分辨率与比例裁剪，实时预览\n" +
+                "• 去水印：框选或涂抹标记，离线修复；透明图片可保留透明通道\n" +
                 "• 场景预设：发行歌曲审核标准等一键套参数，偏离标准自动提醒\n" +
-                "• 任务中心：并发任务、真实进度、播放预览、下载、重命名（即时生效）、裁剪\n" +
-                "• 图片：格式转换 + 分辨率调整，实时预览\n" +
+                "• 任务中心：并发任务、真实进度、播放预览、下载、重命名与裁剪\n" +
                 "• 识别：魔数嗅探真实格式，识破改后缀与损坏文件",
                 style = MaterialTheme.typography.bodySmall
             )

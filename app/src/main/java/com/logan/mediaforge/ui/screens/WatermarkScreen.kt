@@ -233,7 +233,7 @@ fun WatermarkScreen() {
                         Text("水印区域恢复透明（透明图片专用）", style = MaterialTheme.typography.bodyMedium)
                         Text(
                             if (st.hasAlpha) "已检测到透明通道：开启后水印区域直接变完全透明，不再用画面填补"
-                            else "透明 LOGO / 免抠图去水印：开启后涂抹处直接变完全透明（不补画面）",
+                            else "透明 LOGO / 直接透明去水印：开启后涂抹处直接变完全透明（不补画面）",
                             style = MaterialTheme.typography.labelSmall,
                             color = MaterialTheme.colorScheme.onSurfaceVariant
                         )
@@ -477,7 +477,6 @@ private fun MaskEditor(
                                     val b = WatermarkState.box ?: return
                                     WatermarkState.box = InpaintEngine.BoxRect(b.l, b.t, n.first, n.second)
                                 }
-                                null -> { }
                             }
                         }
                         fun finishEdit() {
@@ -486,7 +485,7 @@ private fun MaskEditor(
                                 if (pts.size >= 2)
                                     onStrokeDone(InpaintEngine.Stroke(pts, WatermarkState.brushPct / 100f / 2f))
                                 ptsBuf.clear()
-                            } else if (mode != null) {
+                            } else {
                                 // 规整化：保证 l<r、t<b，且太小则丢弃
                                 val b = WatermarkState.box
                                 if (b != null) {
@@ -613,7 +612,7 @@ private fun androidx.compose.ui.graphics.drawscope.DrawScope.drawStrokePath(
         val x = offX + s.pts[i].first * drawW
         val y = offY + s.pts[i].second * drawH
         // 二次贝塞尔经过相邻两点中点，折线变圆滑，快速拖动也不会断开
-        path.quadraticBezierTo(px, py, (px + x) / 2f, (py + y) / 2f)
+        path.quadraticTo(px, py, (px + x) / 2f, (py + y) / 2f)
         px = x; py = y
     }
     path.lineTo(px, py)

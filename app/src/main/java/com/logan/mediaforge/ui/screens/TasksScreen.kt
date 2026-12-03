@@ -359,8 +359,8 @@ private fun TaskCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
             if (t.status == TaskStatus.COMPLETED) {
-                // 图片类任务（格式转换 / 去水印 / 抠图）完成后直接展示结果预览图，
-                // 点击可查看大图；透明区域用棋盘格背景显示，一眼看清抠图/去水印效果
+                // 图片类任务（格式转换 / 去水印）完成后直接展示结果预览图，
+                // 点击可查看大图；透明区域用棋盘格背景显示，一眼看清去水印透明效果
                 if (t.kind == TaskKind.IMAGE && t.output != null) {
                     ResultImageThumb(path = t.output!!.absolutePath, onClick = onViewImage)
                 }
@@ -415,7 +415,7 @@ private fun TaskCard(
 /**
  * 图片任务结果预览图：后台降采样解码（不卡列表、不吃内存），
  * 固定高度容器内等比展示，极端比例的图片也不会撑爆布局。
- * 透明区域用棋盘格背景显示（用户能直接看到抠图/去水印的透明效果）；
+ * 透明区域用棋盘格背景显示（用户能直接看到去水印透明模式的效果）；
  * 点击进入大图查看器。
  */
 @Composable
@@ -465,7 +465,7 @@ private fun ResultImageThumb(path: String, onClick: () -> Unit) {
     }
 }
 
-/** 透明背景棋盘格：抠图/透明模式的结果一眼能看出哪里是真的透明 */
+/** 透明背景棋盘格：透明模式结果一眼能看出哪里是真的透明 */
 private fun Modifier.checkerBackground(): Modifier = drawBehind {
     val cell = 18f
     var y = 0f
