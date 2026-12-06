@@ -22,7 +22,7 @@ I would like to submit the following apps to Orion Store.
     "gitlabRepo": "",
     "gitlabDomain": "",
     "codebergRepo": "",
-    "releaseKeyword": "MediaForge",
+    "releaseKeyword": "apk",
     "packageName": "com.logan.mediaforge",
     "category": "Media",
     "author": "luogen-vip",
